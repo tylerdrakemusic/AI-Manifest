@@ -21,4 +21,5 @@ def test_mcp_dependency_excludes_the_audited_affected_version() -> None:
     mcp = _requirement_for("mcp").specifier
 
     assert not mcp.contains("1.28.1")
+    assert not mcp.contains("1.29.0")
     assert mcp.contains("1.30.0")
